@@ -1,0 +1,29 @@
+# Local Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+
+# Local credentials and deployment configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+cookies*.json
+session*.json
+config.local.*
+
+# Private runtime data
+runtime-data/
+private-data/
+transcripts/
+logs/
+*.log
+
+# Desktop metadata
+.DS_Store
+Thumbs.db
